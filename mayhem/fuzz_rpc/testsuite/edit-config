@@ -1,0 +1,1 @@
+<edit-config><target><running/></target><config><netconf-server xmlns="urn:ietf:params:xml:ns:yang:ietf-netconf-server"/></config></edit-config>

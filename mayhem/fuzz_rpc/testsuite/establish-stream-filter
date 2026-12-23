@@ -1,0 +1,1 @@
+<establish-subscription xmlns="urn:ietf:params:xml:ns:yang:ietf-subscribed-notifications"><stream>NETCONF</stream><stream-xpath-filter xmlns:nc="urn:ietf:params:xml:ns:yang:ietf-netconf-notifications">/nc:netconf-config-change</stream-xpath-filter></establish-subscription>

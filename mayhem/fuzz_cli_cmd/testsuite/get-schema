@@ -1,0 +1,1 @@
+get-schema ietf-netconf --version 2013-09-29 --format yang --out schema.yang

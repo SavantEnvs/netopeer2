@@ -1,0 +1,1 @@
+<get-data xmlns="urn:ietf:params:xml:ns:yang:ietf-netconf-nmda" xmlns:ds="urn:ietf:params:xml:ns:yang:ietf-datastores"><datastore>ds:operational</datastore><xpath-filter>/ietf-netconf-monitoring:netconf-state</xpath-filter></get-data>

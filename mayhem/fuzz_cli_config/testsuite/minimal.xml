@@ -1,0 +1,1 @@
+<netconf-client xmlns="urn:cesnet:netopeer2-cli"><output-format>xml</output-format><shrink>false</shrink></netconf-client>

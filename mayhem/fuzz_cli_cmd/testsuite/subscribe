@@ -1,0 +1,1 @@
+subscribe --filter-xpath /ietf-netconf-notifications:netconf-config-change --stream NETCONF --start 2020-01-01T00:00:00Z --stop 2030-01-01T00:00:00Z

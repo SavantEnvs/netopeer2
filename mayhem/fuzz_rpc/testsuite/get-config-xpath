@@ -1,0 +1,1 @@
+<get-config><source><running/></source><filter type="xpath" select="/*"/></get-config>

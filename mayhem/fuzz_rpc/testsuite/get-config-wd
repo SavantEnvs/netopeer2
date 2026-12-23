@@ -1,0 +1,1 @@
+<get-config xmlns:wd="urn:ietf:params:xml:ns:netconf:default:1.0"><source><running/></source><with-defaults xmlns="urn:ietf:params:xml:ns:yang:ietf-netconf-with-defaults">report-all-tagged</with-defaults></get-config>

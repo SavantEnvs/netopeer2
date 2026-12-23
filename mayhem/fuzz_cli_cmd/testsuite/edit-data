@@ -1,0 +1,1 @@
+edit-data --datastore running --defop replace --config /dev/null

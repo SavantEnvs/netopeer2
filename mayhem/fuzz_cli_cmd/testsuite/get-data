@@ -1,0 +1,1 @@
+get-data --datastore operational --filter-xpath /ietf-interfaces:interfaces --config-filter false --origin ietf-origin:unknown --max-depth 3 --with-origin

@@ -1,0 +1,9 @@
+project: savantenvs/netopeer2
+target: fuzz_rpc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rpc/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_rpc
+    libfuzzer: true
+    timeout: 30

@@ -1,0 +1,1 @@
+edit-config --target running --defop merge --test set --error stop --config /dev/null

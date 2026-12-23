@@ -1,0 +1,1 @@
+<get><filter type="xpath" select="/ietf-netconf-monitoring:netconf-state/sessions" xmlns:ncm="urn:ietf:params:xml:ns:yang:ietf-netconf-monitoring"/></get>

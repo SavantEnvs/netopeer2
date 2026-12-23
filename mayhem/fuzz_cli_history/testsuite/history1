@@ -1,0 +1,4 @@
+get-config --source running
+lock --target running
+connect --host localhost
+subscribe --stream NETCONF

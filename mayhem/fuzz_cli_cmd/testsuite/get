@@ -1,0 +1,1 @@
+get --filter-xpath /ietf-netconf-monitoring:netconf-state --defaults report-all --rpc-timeout 10

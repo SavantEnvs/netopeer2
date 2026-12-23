@@ -1,0 +1,1 @@
+get-config --source running --filter-subtree --defaults trim --out out.xml

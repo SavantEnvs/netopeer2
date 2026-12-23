@@ -1,0 +1,1 @@
+modify-sub --id 1 --filter-xpath /ietf-interfaces:interfaces --stop-time 2030-01-01T00:00:00Z
